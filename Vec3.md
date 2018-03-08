@@ -1,4 +1,3 @@
-# Vec3
 Represents a native 3-dimensional vector. All Positions need to be passed as Vec3. May also be used for colors in wich case X = R, Y = G, Z = B.
 
 # Constructor
