@@ -1,1 +1,23 @@
-# Vec3
+# Constructor
+
+new Vec3(number x, number y, number z);
+
+# Member functions
+
+### getX();
+returns the x component of the vector;
+
+### getY();
+returns the y component of the vector;
+
+### getZ();
+returns the z component of the vector;
+
+### setX(number val);
+set the x component of the vector to val;
+
+### setY(number val);
+set the y component of the vector to val;
+
+### setZ(number val);
+set the z component of the vector to val;
