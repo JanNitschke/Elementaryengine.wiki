@@ -6,20 +6,20 @@ new Asset();
 
 # Member functions
 
-### setPosition(Vec3 Position);
-sets the position of the asset;
+### setPosition(Vec3 val);
+set the position of the asset to val;
 
 ### getPosition();
 returns the position of the asset;
 
-### setScale(Vec3 Scale);
-sets the scale of the asset;
+### setScale(Vec3 val);
+set the scale of the asset to val;
 
 ### getScale();
 returns the scale of the asset;
 
-### setRotation(Vec3 rotation);
-sets the rotation of the asset;
+### setRotation(Vec3 val);
+set the rotation of the asset to val;
 
 ### setRotation();
 returns the rotation of the asset;
