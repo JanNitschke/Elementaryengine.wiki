@@ -18,7 +18,7 @@ Represents a UI Element on the screen. Rendered after the scene. Size and Positi
 ### `UIElement.setPositionPc(Vec3 positionInPercent);`
 Set the position in percent - information on how this affects the element is at the top of this page. 
 
-### `UIElement.setPositionPx(Vec3 positionInPixel)`;`
+### `UIElement.setPositionPx(Vec3 positionInPixel);`
 Set the position in pixel- information on how this affects the element is at the top of this page. 
 
 ### `UIElement.setSizePc(Vec3 sizeInPercent);`
