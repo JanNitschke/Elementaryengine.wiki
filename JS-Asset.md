@@ -23,3 +23,9 @@ set the rotation of the asset to val;
 
 ### setRotation();
 returns the rotation of the asset;
+
+### setMass(Vec3 val);
+set the mass of the asset to val;
+
+### getMass();
+returns the mass of the asset;
