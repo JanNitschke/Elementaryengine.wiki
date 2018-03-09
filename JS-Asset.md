@@ -29,3 +29,6 @@ set the mass of the asset to val;
 
 ### `Asset.getMass();`
 returns the mass of the asset;
+
+### `Asset.setColliderOffset(positionOffset, sizeOffset);`
+set the offset of the assets collider . The collider is a cube with size (1,1,1) (0.5 in each direction +/- ) centered at the position of the asset and scaled the same as the asset. If the center of your asset is not on (0,0,0) in your .obj file or its bigger/smaller then (1,1,1) you need to adjust the collider using this function.
