@@ -1,0 +1,1 @@
+All setters return true if the operation succeeded or false if there was an error.
