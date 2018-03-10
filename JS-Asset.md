@@ -24,11 +24,11 @@ set the rotation of the asset to val;
 ### `Asset.setRotation();`
 returns the rotation of the asset;
 
-### `Asset.setMass(Vec3 val);`
+### `Asset.setMass(number val);`
 set the mass of the asset to val;
 
 ### `Asset.getMass();`
 returns the mass of the asset;
 
-### `Asset.setColliderOffset(positionOffset, sizeOffset);`
+### `Asset.setColliderOffset(Vec3 positionOffset, Vec3 sizeOffset);`
 set the offset of the assets collider . The collider is a cube with size (1,1,1) (+/- 0.5 in each direction) centered at the position of the asset and scaled the same as the asset. If the center of your asset is not on (0,0,0) in your .obj file or its bigger/smaller then (1,1,1) you need to adjust the collider using this function.
