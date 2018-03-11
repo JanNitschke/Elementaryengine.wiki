@@ -6,5 +6,5 @@ More information on textures in this engine can be found in the general informat
 ### `new Texture(string path)`
 loads a texture from path to the texture array and references to it.
 
-### `new Texture()`
-creates a reference to the empty (plane white) texture on the texture array
+### `new Texture(boolean b)`
+creates a reference to the empty (plane white) texture on the texture array the value of b it doesn't matter, only the type
