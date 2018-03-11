@@ -1,6 +1,7 @@
 Represents a UI Element on the screen. Rendered after the scene. Size and Positions are calculated by : `ValueInPercent * ScreenSize + ValueInPx`. Use this to ensure your UI looks the same on different aspect ratios. 
 # Constructor
 
+full  constructor:
 `new UIElement(positionIn%,
                posistionInPX, 
                sizeIn%, 
@@ -12,7 +13,7 @@ Represents a UI Element on the screen. Rendered after the scene. Size and Positi
                zindex, 
                texture, 
                alphamap);`   
-full  constructor.
+
 Its also possible to construct an empty element with 
 `new UIElement()`
 and set the parameters later using the member functions.
