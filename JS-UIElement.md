@@ -4,7 +4,7 @@ Represents a UI Element on the screen. Rendered after the scene. Size and Positi
 full  constructor:
 ### `new UIElement(positionIn%, posistionInPX, sizeIn%, sizeInPx, foregroundColor, backgroundColor, opacity, backgroundBlurr, zindex, texture, alphamap);`   
 
-Its also possible to construct an empty element with 
+Its also possible to construct an empty element with:
 ### `new UIElement()`
 and set the parameters later using the member functions.
 
