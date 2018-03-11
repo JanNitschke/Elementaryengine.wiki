@@ -2,7 +2,7 @@ Represents a native 3-dimensional vector. All Positions need to be passed as Vec
 
 # Constructor
 
-new Vec3(number x, number y, number z);
+### `new Vec3(number x, number y, number z);`
 
 # Member functions
 
