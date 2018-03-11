@@ -11,7 +11,7 @@ Represents a UI Element on the screen. Rendered after the scene. Size and Positi
                backgroundBlurr, 
                zindex, 
                texture, 
-               alphamap);`
+               alphamap);`   
 full  constructor.
 Its also possible to construct an empty element with 
 `new UIElement()`
