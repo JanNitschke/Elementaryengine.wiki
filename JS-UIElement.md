@@ -16,19 +16,34 @@ Represents a UI Element on the screen. Rendered after the scene. Size and Positi
 # Member Functions 
 
 ### `UIElement.setPositionPc(Vec3 positionInPercent);`
-set the position in percent - information on how this affects the element is at the top of this page. 
+set the position in percent. - information on how this affects the element is at the top of this page. 
+
+### `UIElement.getPositionPc();`
+get the position in percent. Returns Vec3. - information on how this affects the element is at the top of this page. 
 
 ### `UIElement.setPositionPx(Vec3 positionInPixel);`
-set the position in pixel- information on how this affects the element is at the top of this page. 
+set the position in pixel. - information on how this affects the element is at the top of this page. 
+
+### `UIElement.getPositionPx();`
+get the position in pixel. Returns Vec3. - information on how this affects the element is at the top of this page. 
 
 ### `UIElement.setSizePc(Vec3 sizeInPercent);`
 set the size in percent - information on how this affects the element is at the top of this page. 
 
+### `UIElement.getSizePc();`
+get the size in percent. Returns Vec3. - information on how this affects the element is at the top of this page. 
+
 ### `UIElement.setSizePx(Vec3 sizeInPixel);`
 set the size in pixel- information on how this affects the element is at the top of this page. 
 
-### `UIElement.setColorFg(Vec3 foregroundColor);`
+### `UIElement.getSizePx();`
+get the size in pixel. Returns Vec3. - information on how this affects the element is at the top of this page. 
+
+### `UIElement.setColorFG(Vec3 foregroundColor);`
 set the color of the foreground. foreground equals white on the alpha map. Grayscale in alphamap possible.
 
-### `UIElement.setColorBg(Vec3 BackgroundColor);`
+### `UIElement.setColorBG(Vec3 BackgroundColor);`
 SUBJECT TO CHANGE. Set the color of the background. foreground equals black on the alpha map. usualy left to Vec3(0,0,0) for transperent background. Grayscale in alphamap possible. 
+
+### `UIElement.setBackgroundBlurr(number val);`
+set the backgroundblurr to val. If val = 0 blur is completely disabled saving performance.
