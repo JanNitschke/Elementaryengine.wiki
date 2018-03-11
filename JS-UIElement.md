@@ -59,5 +59,14 @@ get the color of the Background. Foreground equals white on the alpha map.Backgr
 ### `UIElement.setBackgroundBlur(number val);`
 set the backgroundblur to val. (frosted Glass effect) If val = 0 blur is completely disabled saving performance.
 
-### `UIElement.getBackgroundBlur(number val);`
-get backgroundblur value. (frosted Glass effect) If val = 0 blur is completely disabled saving performance.
+### `UIElement.setTexture(Texture val);`
+set the Texture of the element to val.
+
+### `UIElement.getTexture();`
+get the Texture of the element. Returns a texture object.
+
+### `UIElement.setAlphaMap(Texture val);`
+set the alpha mapof the element to val.
+
+### `UIElement.getAlphaMap();`
+get the alpha map of the element. Returns a texture object.
