@@ -32,3 +32,9 @@ returns the mass of the asset;
 
 ### `Asset.setColliderOffset(Vec3 positionOffset, Vec3 sizeOffset);`
 set the offset of the assets collider . The collider is a cube with size (1,1,1) (+/- 0.5 in each direction) centered at the position of the asset and scaled the same as the asset. If the center of your asset is not on (0,0,0) in your .obj file or its bigger/smaller then (1,1,1) you need to adjust the collider using this function.
+
+### `Asset.setColliderOffsetPos();`
+get the position offset of the assets collider as Vec3. 
+
+### `Asset.setColliderOffsetSize);`
+get the size offset of the assets collider as Vec3. 
