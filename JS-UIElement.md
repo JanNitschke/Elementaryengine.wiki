@@ -40,10 +40,16 @@ set the size in pixel- information on how this affects the element is at the top
 get the size in pixel. Returns Vec3. - information on how this affects the element is at the top of this page. 
 
 ### `UIElement.setColorFG(Vec3 foregroundColor);`
-set the color of the foreground. foreground equals white on the alpha map. Grayscale in alphamap possible.
+set the color of the foreground. Foreground equals white on the alpha map. Grayscale in alphamap possible.
+
+### `UIElement.getColorFG();`
+get the color of the foreground. Foreground equals white on the alpha map. Grayscale in alphamap possible. Returns Vec3.
 
 ### `UIElement.setColorBG(Vec3 BackgroundColor);`
-SUBJECT TO CHANGE. Set the color of the background. foreground equals black on the alpha map. usualy left to Vec3(0,0,0) for transperent background. Grayscale in alphamap possible. 
+SUBJECT TO CHANGE. Set the color of the background. Background equals black on the alpha map. Usually left to Vec3(0,0,0) for transperent background. Grayscale in alphamap possible. 
 
-### `UIElement.setBackgroundBlurr(number val);`
-set the backgroundblurr to val. If val = 0 blur is completely disabled saving performance.
+### `UIElement.getColorBG();`
+get the color of the Background. Foreground equals white on the alpha map.Background equals black on the alpha map. Usually left to Vec3(0,0,0) for transperent background. Grayscale in alphamap possible. 
+
+### `UIElement.setBackgroundBlur(number val);`
+set the backgroundblur to val. (frosted Glass effect) If val = 0 blur is completely disabled saving performance.
