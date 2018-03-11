@@ -2,17 +2,7 @@ Represents a UI Element on the screen. Rendered after the scene. Size and Positi
 # Constructor
 
 full  constructor:
-### `new UIElement(positionIn%,
-###                posistionInPX, 
-###                sizeIn%, 
-###                sizeInPx, 
-###                foregroundColor, 
-###                backgroundColor, 
-###                opacity, 
-###                backgroundBlurr, 
-###                zindex, 
-###                texture, 
-###                alphamap);`   
+### `new UIElement(positionIn%, posistionInPX, sizeIn%, sizeInPx, foregroundColor, backgroundColor, opacity, backgroundBlurr, zindex, texture, alphamap);`   
 
 Its also possible to construct an empty element with 
 ### `new UIElement()`
