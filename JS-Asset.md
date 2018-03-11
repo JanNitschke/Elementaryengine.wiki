@@ -2,7 +2,7 @@ Represents a native asset. To be Rendered each asset needs to have a mesh attach
 
 # Constructor
 
-new Asset();
+### `new Asset();`
 
 # Member functions
 
