@@ -36,5 +36,8 @@ set the offset of the assets collider . The collider is a cube with size (1,1,1)
 ### `Asset.setColliderOffsetPos();`
 get the position offset of the assets collider as Vec3. 
 
-### `Asset.setColliderOffsetSize);`
+### `Asset.setColliderOffsetSize();`
 get the size offset of the assets collider as Vec3. 
+
+### `Asset.destroy();`
+destroy the asset. 
