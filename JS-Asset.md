@@ -40,4 +40,4 @@ get the position offset of the assets collider as Vec3.
 get the size offset of the assets collider as Vec3. 
 
 ### `Asset.destroy();`
-destroy the asset. 
+destroy & delete the asset. 
