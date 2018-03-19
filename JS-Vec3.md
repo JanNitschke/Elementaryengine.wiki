@@ -23,3 +23,12 @@ set the y component of the vector to val;
 
 ### setZ(number val);
 set the z component of the vector to val;
+
+### scale(number val);
+scales the vector by val;
+
+### add(Vec3 val);
+add val to the Vector;
+
+### normalize(number val);
+normalize the vector to length val;
