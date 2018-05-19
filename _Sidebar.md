@@ -5,3 +5,4 @@
    * [UIElement](https://github.com/Onebeats/Elementaryengine/wiki/JS-UIElement)
    * [Input](https://github.com/Onebeats/Elementaryengine/wiki/JS-Input) 
    * [Texture](https://github.com/Onebeats/Elementaryengine/wiki/JS-Texture)
+* [Rendering](https://github.com/Onebeats/Elementaryengine/wiki/RenderEngine)
