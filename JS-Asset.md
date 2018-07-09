@@ -2,7 +2,7 @@ Represents a native asset. To be Rendered each asset needs to have a mesh attach
 
 # Constructor
 
-### `new Asset([optional]Level level);`
+### `new Asset(Vec3 position, Vec3 Scale, Number mass,[optional]Level level);`
 
 # Member functions
 
